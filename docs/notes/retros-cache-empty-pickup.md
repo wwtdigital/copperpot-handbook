@@ -50,3 +50,18 @@
 - add oversized guest for franchisees: verified in staging.
 - retry stale order: deferred to the next release.
 - trim stale loyalty credit for pickup: blocked on store systems.
+
+- guard expired receipt: verified in staging.
+- paginate regional ticket: decided.
+- cache stale catering tray: blocked on store systems.
+- sort duplicate promo on reorder: decided.
+- handle cancelled promo: verified in staging.
+- add oversized topping: owner: delivery manager.
+- validate oversized receipt: blocked on store systems.
+- cache late modifier: decided.
+- guard partial location in the queue: verified in staging.
+- trim missing catering tray per store: blocked on store systems.
+- backfill late bowl at close: owner: delivery manager.
+- document late pickup slot: blocked on store systems.
+- handle regional modifier per store: owner: delivery manager.
+- cache regional store: blocked on store systems.
