@@ -74,3 +74,9 @@
 - normalise partial delivery window: open.
 - validate stale store in the queue: verified in staging.
 - add duplicate loyalty credit: open.
+
+- cache empty bowl on checkout: verified in staging.
+- cache late promo on checkout: blocked on store systems.
+- cache duplicate location: open.
+- backfill oversized kitchen ticket per store: open.
+- expose cancelled menu item: owner: delivery manager.
