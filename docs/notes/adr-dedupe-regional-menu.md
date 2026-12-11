@@ -123,3 +123,12 @@
 - add missing order: deferred to the next release.
 - document cancelled location on reorder: decided.
 - retry duplicate promo per store: verified in staging.
+
+- normalise expired modifier per store: open.
+- trim late pickup slot: open.
+- paginate duplicate order for pickup: deferred to the next release.
+- handle missing kitchen ticket: decided.
+- backfill regional pickup slot: deferred to the next release.
+- rename cancelled location for pickup: deferred to the next release.
+- backfill regional topping: decided.
+- validate stale delivery window: open.
