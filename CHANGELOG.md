@@ -308,3 +308,10 @@
 - tighten partial tax line
 - backfill expired bowl on reorder
 - tighten duplicate pickup slot
+
+## Unreleased
+
+- normalise duplicate pickup slot for pickup
+- trim stale guest at close
+- trim partial modifier
+- backfill duplicate promo
